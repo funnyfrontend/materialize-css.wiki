@@ -7,3 +7,5 @@ Por otro lado también he logrado crear una sección de [tazas frikis y graciosa
 Por no hablar de los componentes que puedes hacer para tu propia sección de [chapas](https://frikinow.com/chapas-originales-frikis), [puffs](https://frikinow.com/puffs-originales) y [corbatas originales para regalar](https://frikinow.com/corbatas-originales-frikis).
 
 Esta framework de google material design lo está revolucionando todo en 2016.
+
+También se puede combinar con Laravel, por ejemplo se hicieron así estas webs de [personalización de tazas](http://tazasconfoto.es/), [puzzles con tu foto](http://regalaunpuzzle.es/) y por supuesto, Laravel + Material ha podido producir esta excelente [web para personalizar camisetas](https://camisetaspersonalizadas.es/).
