@@ -2,7 +2,7 @@ Tutorial para aprender Materialize.CSS.
 
 Con este código he logrado crear mi web que sirve para saber [que regalar a un friki](https://frikinow.com).
 
-Por otro lado también he logrado crear una sección de [tazas frikis y graciosas](https://frikinow.com/tazas-originales-frikis) muy buena. Reusando estos componentes he tirado por otra forma de [regalar cojines originales](frikinow.com/cojines-originales-frikis).
+Por otro lado también he logrado crear una sección de [tazas frikis y graciosas](https://frikinow.com/tazas-originales-frikis) muy buena. Reusando estos componentes he tirado por otra forma de [regalar cojines originales](https://frikinow.com/cojines-originales-frikis).
 
 Por no hablar de los componentes que puedes hacer para tu propia sección de [chapas](https://frikinow.com/chapas-originales-frikis), [puffs](https://frikinow.com/puffs-originales) y [corbatas originales para regalar](https://frikinow.com/corbatas-originales-frikis).
 
