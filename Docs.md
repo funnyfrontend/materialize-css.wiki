@@ -9,3 +9,5 @@ Por no hablar de los componentes que puedes hacer para tu propia sección de [ch
 Esta framework de google material design lo está revolucionando todo en 2016.
 
 También se puede combinar con Laravel, por ejemplo se hicieron así estas webs de [personalización de tazas](http://tazasconfoto.es/), [puzzles con tu foto](http://regalaunpuzzle.es/) y por supuesto, Laravel + Material ha podido producir esta excelente [web para personalizar camisetas](https://camisetaspersonalizadas.es/).
+
+Todo estos frameworks nos están ayudando a crear esta web de [regalos con tu foto](http://regalospersonales.com/personalizados/) para poder triunfar en 2017.
